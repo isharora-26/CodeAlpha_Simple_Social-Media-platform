@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>My Profile</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+
+<h1>👤 My Profile</h1>
+
+<div>
+
+<button onclick="window.location='index.html'">
+🏠 Home
+</button>
+
+<button onclick="logout()" class="logoutBtn">
+🚪 Logout
+</button>
+
+</div>
+
+</header>
+
+
+<div class="profileBanner"></div>
+
+<div class="profileCard">
+
+<div class="profileAvatar">
+
+👤
+
+</div>
+
+<h2 id="profileUsername"></h2>
+
+<p id="profileEmail"></p>
+
+<div class="profileStats">
+
+<div>
+
+<h3 id="profileFollowers">0</h3>
+
+<span>Followers</span>
+
+</div>
+
+<div>
+
+<h3 id="profilePosts">0</h3>
+
+<span>Posts</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<h2 style="margin:30px 0 15px;">
+My Posts
+</h2>
+
+<div id="myPosts"></div>
+
+</div>
+
+<script src="script.js"></script>
+<footer>
+
+SocialConnect | Developed by Ish Arora
+
+</footer>
+
+</body>
+
+</html>
